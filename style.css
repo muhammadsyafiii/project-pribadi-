@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f4f8;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  color: white;
+  background-color: #3498db;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+button:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.option {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: white;
+}
+
+/* Warna berbeda tiap jawaban */
+.option:nth-child(1) {
+  background-color: #f1c40f;
+}
+.option:nth-child(2) {
+  background-color: #e67e22;
+}
+.option:nth-child(3) {
+  background-color: #1abc9c;
+}
+.option:nth-child(4) {
+  background-color: #9b59b6;
+}
+
+.option.correct {
+  background-color: #2ecc71 !important;
+}
+.option.wrong {
+  background-color: #e74c3c !important;
+}
+.option:hover {
+  opacity: 0.8;
+}
